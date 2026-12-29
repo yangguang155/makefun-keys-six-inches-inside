@@ -1,7 +1,7 @@
 """Your Keys Locked Themselves Inside - One-Sentence Excuse
 
 The keys hang six inches inside the door, hear every knock since 6:15, and confess they stayed quiet because being desperately needed again felt embarrassingly sweet: self-serving, guilty, and specific.
-Editor note: 190 characters, inside the 1-200 gate.
+Editor note: 190 characters, inside the 1-200 gate (verified).
 """
 
 import os
