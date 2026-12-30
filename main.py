@@ -6,7 +6,7 @@ because being wanted that badly felt shamefully good.
 
 import os
 
-# The one sentence the keys would say if they could talk.
+# Their confession, in a single sentence.
 ENTRY = (
     'We are hanging on the hook six inches inside the door, '
     'close enough to hear every knock since 6:15, and yes, '
